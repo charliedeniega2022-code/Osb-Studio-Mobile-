@@ -1,0 +1,6 @@
+{
+  "name": "OBS Studio Mobile",
+  "description": "Broadcast-grade mobile studio with live CameraX preview, Studio Mode dual monitors, editable text overlays, live mic VU metering, HD recording, and local clip playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

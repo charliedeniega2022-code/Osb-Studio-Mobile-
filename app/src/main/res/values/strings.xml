@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">OBS Studio Mobile</string>
+    <string name="studio_version_subtitle">33.1.0 • Control Room</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_scenes">Scenes</string>
+    <string name="nav_audio">Audio</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Studio Monitor & Tally -->
+    <string name="label_program">PROGRAM</string>
+    <string name="label_preview">PREVIEW</string>
+    <string name="label_live_rec">REC</string>
+    <string name="label_standby">STANDBY</string>
+    <string name="label_studio_mode">Studio Mode</string>
+    <string name="action_cut">CUT</string>
+    <string name="action_fade">FADE</string>
+    <string name="action_record">Record</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_enable_camera">Enable Camera</string>
+    <string name="action_overlay">Overlay</string>
+    <string name="action_clips">Clips</string>
+    <string name="action_stream_setup">Stream Setup</string>
+    <string name="cd_flip_camera">Switch front or back camera</string>
+    <string name="cd_toggle_flash">Toggle camera flash torch</string>
+    <string name="cd_toggle_studio_mode">Toggle Studio Mode dual monitors</string>
+    <string name="cd_open_clips">Open recorded clips gallery</string>
+    <string name="cd_edit_overlay">Edit text overlay</string>
+    <string name="camera_permission_rationale">Grant Camera and Microphone access to preview live video and record HD clips.</string>
+    <string name="camera_preview_off">Camera feed paused</string>
+    <string name="streaming_status_disconnected">RTMP offline • Local recording ready</string>
+    <string name="streaming_status_configured">RTMP target saved • Publishing module not bundled</string>
+
+    <!-- Scenes & Sources -->
+    <string name="scenes_title">Scenes &amp; Sources</string>
+    <string name="action_add_scene">Add Scene</string>
+    <string name="action_add_source">Add Source</string>
+    <string name="label_sources">SOURCES</string>
+    <string name="label_active_program">ON PROGRAM</string>
+    <string name="label_staged_preview">ON PREVIEW</string>
+    <string name="cd_scene_options">Scene options</string>
+    <string name="cd_toggle_source_visibility">Toggle source visibility</string>
+    <string name="cd_delete_source">Remove source</string>
+    <string name="cd_delete_scene">Delete scene</string>
+    <string name="cd_rename_scene">Rename scene</string>
+
+    <!-- Audio Mixer -->
+    <string name="audio_title">Audio Mixer</string>
+    <string name="audio_mic_monitoring">Live Metering</string>
+    <string name="audio_noise_gate">Noise Gate</string>
+    <string name="audio_recording_shared_mic">Recording active — mic held by VideoCapture</string>
+    <string name="audio_permission_needed">Microphone permission required for live VU metering</string>
+    <string name="action_grant_mic">Allow Microphone</string>
+    <string name="cd_mute_channel">Toggle channel mute</string>
+
+    <!-- Overlay Editor -->
+    <string name="overlay_editor_title">Text Overlay</string>
+    <string name="overlay_text_label">Overlay Message</string>
+    <string name="overlay_visible_label">Show on monitor</string>
+    <string name="overlay_position_label">Anchor Position</string>
+    <string name="overlay_style_label">Badge Style</string>
+    <string name="overlay_scale_label">Text Size</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Clips Gallery & Player -->
+    <string name="clips_title">Recorded Clips</string>
+    <string name="clips_empty_title">No recordings yet</string>
+    <string name="clips_empty_subtitle">Tap Record in Studio to save HD MP4 clips to Movies/OBSStudioMobile.</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="confirm_delete_clip_title">Delete recording?</string>
+    <string name="confirm_delete_clip_body">This permanently removes the clip from your device and studio gallery.</string>
+    <string name="cd_play_pause">Play or pause clip</string>
+    <string name="cd_close">Close</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Stream &amp; Video</string>
+    <string name="settings_rtmp_section">RTMP Output</string>
+    <string name="settings_rtmp_url">RTMP Server URL</string>
+    <string name="settings_stream_key">Stream Key</string>
+    <string name="settings_rtmp_disclaimer">Credentials are stored locally on this device only. Live RTMP packet publishing requires a native streaming module and is disabled in this build.</string>
+    <string name="settings_rtmp_invalid_url">Enter a valid rtmp:// or rtmps:// server URL.</string>
+    <string name="settings_video_section">Video Capture</string>
+    <string name="settings_quality_label">Recording Quality</string>
+    <string name="settings_fps_label">Target Frame Rate</string>
+    <string name="settings_transition_section">Studio Transitions</string>
+    <string name="settings_storage_section">Local Storage</string>
+    <string name="cd_toggle_key_visibility">Show or hide stream key</string>
+</resources>
